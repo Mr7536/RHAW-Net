@@ -1,6 +1,6 @@
 # RHAW-Net
 
-> I would like to express my sincere gratitude Associate Professor to Professor Xu Xi for his generous guidance and support throughout this work.
+> I would like to express my sincere gratitude to Associate Professor Xu Xi for his generous guidance and support throughout this work.
 
 **RHAW-Net: A Recursive Optimization Heterogeneous Asymmetric Watermarking Network for Remote Sensing Images**
 
